@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.34.1 (2026-04-14)
+
+Full Changelog: [v1.34.0...v1.34.1](https://github.com/anthropics/anthropic-sdk-ruby/compare/v1.34.0...v1.34.1)
+
+### Chores
+
+* **ci:** remove release-doctor workflow ([0947aca](https://github.com/anthropics/anthropic-sdk-ruby/commit/0947acaf0af66d9918f6a6faea03ab8f129932af))
+
 ## 1.34.0 (2026-04-14)
 
 Full Changelog: [v1.33.1...v1.34.0](https://github.com/anthropics/anthropic-sdk-ruby/compare/v1.33.1...v1.34.0)
